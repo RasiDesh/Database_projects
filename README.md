@@ -1,4 +1,4 @@
-# sql_projects
+# Database_projects
 Database projects 
 
 1. PolyClinic.sql
