@@ -1,6 +1,5 @@
 # sql_projects
 Database projects 
-Programs written in MySQL
 
 1. PolyClinic.sql
 
